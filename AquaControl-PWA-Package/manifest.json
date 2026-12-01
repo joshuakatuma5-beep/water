@@ -1,0 +1,25 @@
+
+{
+  "name": "AquaControl Pro - Smart Water Pump",
+  "short_name": "AquaControl",
+  "description": "Pump water from phone, manage tanks, check pump health - Trusted by 120+ plots in Thika",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#020617",
+  "theme_color": "#0ea5e9",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
