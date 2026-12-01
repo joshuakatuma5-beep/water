@@ -1,0 +1,27 @@
+AquaControl Pro - PWA Install Files
+Owner: Joshua Katuma | M-PESA: Kelvin Kathuma - Pochi 0792612307
+
+FILES IN THIS FOLDER:
+- manifest.json (app name, icons, shortcuts)
+- sw.js (offline + no-cache for /api/)
+- icon-192.png, icon-512.png (+ maskable versions)
+
+HOW TO USE:
+1. Put ALL these files in SAME folder as your index.html (your frontend file).
+   Do NOT put them in subfolder. Must be: /index.html, /manifest.json, /sw.js, /icon-*.png
+2. In <head> of index.html, make sure you have:
+   <link rel="manifest" href="/manifest.json">
+   <meta name="theme-color" content="#0ea5e9">
+   <link rel="apple-touch-icon" href="/icon-192.png">
+   <meta name="mobile-web-app-capable" content="yes">
+   <meta name="apple-mobile-web-app-capable" content="yes">
+   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+3. At end of <body>, before </body>:
+   <script>
+     if ('serviceWorker' in navigator) {
+       window.addEventListener('load', () => navigator.serviceWorker.register('/sw.js'));
+     }
+   </script>
+4. Deploy via HTTPS only (Vercel / Netlify / tiiny.host / Render). PWA Install will NOT show on http://localhost except for testing.
+5. On phone Chrome: Menu > Add to Home Screen / Install App. On iPhone Safari: Share > Add to Home Screen.
+6. Backend: sw.js NEVER caches /api/ calls, so login/tanks/pump always go to real backend. If backend offline, it returns {error:'Backend offline'} and frontend uses demo mode.

@@ -1,0 +1,76 @@
+{
+  "name": "AquaControl Pro - Smart Water Pump",
+  "short_name": "AquaControl",
+  "description": "Pump water from your phone, manage tanks, protect your pump. By Joshua Katuma. Pay to Pochi 0792612307 - Kelvin Kathuma.",
+  "id": "/",
+  "start_url": "/index.html",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#020617",
+  "theme_color": "#0ea5e9",
+  "lang": "en",
+  "categories": [
+    "utilities",
+    "productivity",
+    "business"
+  ],
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-192-maskable.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-512-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "/screenshot-1.png",
+      "sizes": "540x720",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "AquaControl Dashboard"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Pump Control",
+      "url": "/index.html#pump",
+      "description": "Turn pump ON/OFF"
+    },
+    {
+      "name": "My Tanks",
+      "url": "/index.html#tanks",
+      "description": "Check tank levels"
+    },
+    {
+      "name": "Pay Pro KSh 299",
+      "url": "/index.html#subscription",
+      "description": "Pay to Pochi 0792612307"
+    }
+  ],
+  "protocol_handlers": [
+    {
+      "protocol": "web+aquacontrol",
+      "url": "/index.html?device=%s"
+    }
+  ]
+}
